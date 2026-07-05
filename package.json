@@ -1,6 +1,6 @@
 {
     "name": "query-groupedby-taxonomy",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Extends the core Query Loop block with a 'Group by Taxonomy' option, enabling grouped front-end output by any selected taxonomy.",
     "author": "Carsten Bach",
     "license": "GPL-2.0-or-later",

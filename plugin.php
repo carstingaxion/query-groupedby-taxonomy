@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Query Posts Grouped by Taxonomy
  * Description:       Extends the core Query Loop block with a "Group by Taxonomy" option, enabling grouped front-end output by any selected taxonomy.
- * Version:           0.1.0
+ * Version:           0.1.1
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            carstenbach
